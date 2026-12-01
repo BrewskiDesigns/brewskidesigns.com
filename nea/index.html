@@ -225,13 +225,14 @@
   #w-video.max .vid-box, #w-extras.max .vid-box{flex:1; height:auto}   /* video fills most of the screen */
   #w-video .vid-box{height:auto; padding:0; background:#000}
   #w-video .music-video{width:100%; aspect-ratio:1440/1080; display:block; background:#000; border-radius:2px}
-  #w-video.max .music-video{flex:1; aspect-ratio:auto; height:auto; min-height:0; object-fit:contain}
+  #w-video.max .vid-box{display:flex; align-items:center; justify-content:center; min-height:0; overflow:hidden}
+  #w-video.max .music-video{flex:0 0 auto; width:100%; height:92%; aspect-ratio:auto; object-fit:contain}
   #w-video video::-webkit-media-controls-panel{background:transparent; background-image:none}
   #w-video video::-webkit-media-controls-enclosure{background:transparent}
   /* Extras = portrait tour advert (9:16) — window fits the video */
   #w-extras{min-width:0}
   #w-extras .content{max-height:none; padding:11px; overflow:hidden}
-  #w-extras .tour-advert{width:100%; aspect-ratio:1080/1522; display:block; background:#000; border-radius:3px}
+  #w-extras .tour-advert{width:100%; aspect-ratio:1080/1920; display:block; background:#000; border-radius:3px}
   /* keep native controls from darkening the video (WebKit/Safari) */
   #w-extras video::-webkit-media-controls-panel{background:transparent; background-image:none}
   #w-extras video::-webkit-media-controls-enclosure{background:transparent}
@@ -332,7 +333,7 @@
     <div class="window raised" id="w-video" style="left:220px; top:120px; width:480px">
       <div class="titlebar"><span class="t">Videos</span><span class="tbtn raised" data-close>✕</span></div>
       <div class="content">
-        <div class="sunken vid-box"><video class="music-video" src="music video.mov" controls playsinline preload="metadata"></video></div>
+        <div class="sunken vid-box"><video class="music-video" src="music video.mp4" controls playsinline preload="metadata"></video></div>
       </div>
     </div>
 
